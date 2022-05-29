@@ -14,9 +14,21 @@ In the meantime, many features that CI/CD tools have implemented over the years 
 
 ## These Tool Are About Connections
 
+### Sources of Inspiration
+
 The core competency of [Trac](https://trac.edgewall.org/) in its early days was automatically wiring tickets, commits, and wiki pages together. It had only a very rudimentary concept of project management, but it was enough to do a respectable job of managing a Kanban project. Sometimes, it's not about what a tool does, but what it doesn't prevent.
 
 Unfortunately it had very little notion of a release lifecycle, and no sense at all about CI/CD, so as useful as the connections were among everything else, having no connection to build, release, or deployment life cycles becomes problematic as a project grows. So a tool that thinks like Trac but works like modern development practices could have some significant potential.
+
+### You _Really_ Need to Know if People Are Talking About You
+
+The first Wiki I used in depth had a feature called backlinks. At the bottom of every page, you had a list of every page that linked to this one. It seemed like an odd feature, and I don't fault other Wikis for not implementing it, but I do miss it quite a bit. There are several reasons I prefer Wikis with bidirectional links.
+
+Without careful stewardship, wikis tend to rot, and we don't always make the connections that a new or returning team member needs in order to understand how something works. With Backlinks, you get a second chance at finding related pages, because if at least one of the two pages acknowledges that it relates to another, the connection is there.
+
+But the other power I discovered with this is that people make assumptions about things or other people, and they document it in the spot that is interesting to them, but nobody will find until it's too late. One of the other failure modes of projects is when you think someone is going do something for you before it becomes a blocking issue, and then when you go ask them about it you find out that they haven't started because they don't recall agreeing to any such thing, so not only is the solution not ready, but it might evaporate entirely in the ensuing conversation. That's a lot of bad news all at once.
+
+What I found poking at Backlinks was people commenting that some person or tool would be fixing a problem that was never going to happen. Having these sorts of conversations early saved a lot of nasty surprises. And when someone left or got promoted, it was a fairly straightforward process to walk through the Wiki figuring out what duties of theirs needed to be distributed to other people or renegotiated. 
 
 ## Green Builds are Interesting for Moments, Red Builds for Hours
 
