@@ -28,7 +28,7 @@ Without careful stewardship, wikis tend to rot, and we don't always make the con
 
 But the other power I discovered with this is that people make assumptions about things or other people, and they document it in the spot that is interesting to them, but nobody will find until it's too late. One of the other failure modes of projects is when you think someone is going do something for you before it becomes a blocking issue, and then when you go ask them about it you find out that they haven't started because they don't recall agreeing to any such thing, so not only is the solution not ready, but it might evaporate entirely in the ensuing conversation. That's a lot of bad news all at once.
 
-What I found poking at Backlinks was people commenting that some person or tool would be fixing a problem that was never going to happen. Having these sorts of conversations early saved a lot of nasty surprises. And when someone left or got promoted, it was a fairly straightforward process to walk through the Wiki figuring out what duties of theirs needed to be distributed to other people or renegotiated. 
+What I found poking at Backlinks was people commenting that some person or tool would be fixing a problem that was never going to happen. Having these sorts of conversations early saved a lot of nasty surprises. And when someone left or got promoted, it was a fairly straightforward process to walk through the Wiki figuring out what duties of theirs needed to be distributed to other people or renegotiated. Similar for dysfunctional or expensive tools that were candidates for replacement. Which pages talk about it?
 
 ## Green Builds are Interesting for Moments, Red Builds for Hours
 
