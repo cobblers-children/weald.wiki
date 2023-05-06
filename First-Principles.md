@@ -9,6 +9,12 @@ A CI build is a neutral party. If the code works in CI, but not in your machine,
 
 # We Chronicle Actions
 
+Code commits, code reviews, wiki edits, deployments, _rollbacks_, you name it. We record these actions so that we know when we are done, and we know when things were done. Connecting these artifacts to one another paints a story of what happened, and when. 
+
 # We Need Actionable Data
 
+In a CI tool, the red build is the ultimate actionable event, but there are so many more that can be measured, tracked, and alerted upon.
+
 # Software Development is a Team Activity
+
+I am not the only one who needs to know what I've been working on. Nor is my boss. Ultimately, a problem could arise from any action by any team member (or by external parties). When reacting to a production issue we need to be able to discern what is going on. 
